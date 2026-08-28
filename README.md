@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/Shivamjat7/leetcode/tree/master/0212-word-search-ii) |
 | [0284-peeking-iterator](https://github.com/Shivamjat7/leetcode/tree/master/0284-peeking-iterator) |
 | [0312-burst-balloons](https://github.com/Shivamjat7/leetcode/tree/master/0312-burst-balloons) |
+| [0354-russian-doll-envelopes](https://github.com/Shivamjat7/leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/Shivamjat7/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0384-shuffle-an-array](https://github.com/Shivamjat7/leetcode/tree/master/0384-shuffle-an-array) |
 | [0393-utf-8-validation](https://github.com/Shivamjat7/leetcode/tree/master/0393-utf-8-validation) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/Shivamjat7/leetcode/tree/master/0174-dungeon-game) |
 | [0312-burst-balloons](https://github.com/Shivamjat7/leetcode/tree/master/0312-burst-balloons) |
 | [0343-integer-break](https://github.com/Shivamjat7/leetcode/tree/master/0343-integer-break) |
+| [0354-russian-doll-envelopes](https://github.com/Shivamjat7/leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/Shivamjat7/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0403-frog-jump](https://github.com/Shivamjat7/leetcode/tree/master/0403-frog-jump) |
 | [0474-ones-and-zeroes](https://github.com/Shivamjat7/leetcode/tree/master/0474-ones-and-zeroes) |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/Shivamjat7/leetcode/tree/master/0179-largest-number) |
+| [0354-russian-doll-envelopes](https://github.com/Shivamjat7/leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/Shivamjat7/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0436-find-right-interval](https://github.com/Shivamjat7/leetcode/tree/master/0436-find-right-interval) |
 | [0506-relative-ranks](https://github.com/Shivamjat7/leetcode/tree/master/0506-relative-ranks) |
@@ -413,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0354-russian-doll-envelopes](https://github.com/Shivamjat7/leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0436-find-right-interval](https://github.com/Shivamjat7/leetcode/tree/master/0436-find-right-interval) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Shivamjat7/leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1044-longest-duplicate-substring](https://github.com/Shivamjat7/leetcode/tree/master/1044-longest-duplicate-substring) |
@@ -504,5 +508,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Longest Increasing Subsequence
 |  |
 | ------- |
+| [0354-russian-doll-envelopes](https://github.com/Shivamjat7/leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shivamjat7/leetcode/tree/master/0646-maximum-length-of-pair-chain) |
 <!---LeetCode Topics End-->
