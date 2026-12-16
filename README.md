@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shivamjat7/leetcode/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3597-partition-string](https://github.com/Shivamjat7/leetcode/tree/master/3597-partition-string) |
 | [3731-find-missing-elements](https://github.com/Shivamjat7/leetcode/tree/master/3731-find-missing-elements) |
+| [3853-merge-close-characters](https://github.com/Shivamjat7/leetcode/tree/master/3853-merge-close-characters) |
 | [3945-digit-frequency-score](https://github.com/Shivamjat7/leetcode/tree/master/3945-digit-frequency-score) |
 ## Math
 |  |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3597-partition-string](https://github.com/Shivamjat7/leetcode/tree/master/3597-partition-string) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Shivamjat7/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/Shivamjat7/leetcode/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
+| [3853-merge-close-characters](https://github.com/Shivamjat7/leetcode/tree/master/3853-merge-close-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/Shivamjat7/leetcode/tree/master/1260-shift-2d-grid) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Shivamjat7/leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [3597-partition-string](https://github.com/Shivamjat7/leetcode/tree/master/3597-partition-string) |
+| [3853-merge-close-characters](https://github.com/Shivamjat7/leetcode/tree/master/3853-merge-close-characters) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shivamjat7/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Depth-First Search
 |  |
