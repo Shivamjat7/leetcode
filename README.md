@@ -369,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/Shivamjat7/leetcode/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/Shivamjat7/leetcode/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/Shivamjat7/leetcode/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Shivamjat7/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Hash Function
 |  |
 | ------- |
@@ -548,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0622-design-circular-queue](https://github.com/Shivamjat7/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Shivamjat7/leetcode/tree/master/0641-design-circular-deque) |
+| [0933-number-of-recent-calls](https://github.com/Shivamjat7/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Counting Sort
 |  |
 | ------- |
@@ -593,4 +595,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Shivamjat7/leetcode/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Shivamjat7/leetcode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
