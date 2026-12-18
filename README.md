@@ -366,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/Shivamjat7/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Shivamjat7/leetcode/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/Shivamjat7/leetcode/tree/master/0707-design-linked-list) |
+| [0901-online-stock-span](https://github.com/Shivamjat7/leetcode/tree/master/0901-online-stock-span) |
 ## Hash Function
 |  |
 | ------- |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Shivamjat7/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0678-valid-parenthesis-string](https://github.com/Shivamjat7/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0901-online-stock-span](https://github.com/Shivamjat7/leetcode/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Shivamjat7/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shivamjat7/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1856-maximum-subarray-min-product](https://github.com/Shivamjat7/leetcode/tree/master/1856-maximum-subarray-min-product) |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Shivamjat7/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0901-online-stock-span](https://github.com/Shivamjat7/leetcode/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Shivamjat7/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shivamjat7/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1856-maximum-subarray-min-product](https://github.com/Shivamjat7/leetcode/tree/master/1856-maximum-subarray-min-product) |
@@ -583,4 +586,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1856-maximum-subarray-min-product](https://github.com/Shivamjat7/leetcode/tree/master/1856-maximum-subarray-min-product) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Shivamjat7/leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
