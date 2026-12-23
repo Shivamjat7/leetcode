@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/Shivamjat7/leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/Shivamjat7/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0384-shuffle-an-array](https://github.com/Shivamjat7/leetcode/tree/master/0384-shuffle-an-array) |
+| [0391-perfect-rectangle](https://github.com/Shivamjat7/leetcode/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/Shivamjat7/leetcode/tree/master/0393-utf-8-validation) |
 | [0396-rotate-function](https://github.com/Shivamjat7/leetcode/tree/master/0396-rotate-function) |
 | [0399-evaluate-division](https://github.com/Shivamjat7/leetcode/tree/master/0399-evaluate-division) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/Shivamjat7/leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0219-contains-duplicate-ii](https://github.com/Shivamjat7/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0383-ransom-note](https://github.com/Shivamjat7/leetcode/tree/master/0383-ransom-note) |
+| [0391-perfect-rectangle](https://github.com/Shivamjat7/leetcode/tree/master/0391-perfect-rectangle) |
 | [0398-random-pick-index](https://github.com/Shivamjat7/leetcode/tree/master/0398-random-pick-index) |
 | [0432-all-oone-data-structure](https://github.com/Shivamjat7/leetcode/tree/master/0432-all-oone-data-structure) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shivamjat7/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/Shivamjat7/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0382-linked-list-random-node](https://github.com/Shivamjat7/leetcode/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/Shivamjat7/leetcode/tree/master/0384-shuffle-an-array) |
+| [0391-perfect-rectangle](https://github.com/Shivamjat7/leetcode/tree/master/0391-perfect-rectangle) |
 | [0396-rotate-function](https://github.com/Shivamjat7/leetcode/tree/master/0396-rotate-function) |
 | [0398-random-pick-index](https://github.com/Shivamjat7/leetcode/tree/master/0398-random-pick-index) |
 | [0412-fizz-buzz](https://github.com/Shivamjat7/leetcode/tree/master/0412-fizz-buzz) |
@@ -537,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0391-perfect-rectangle](https://github.com/Shivamjat7/leetcode/tree/master/0391-perfect-rectangle) |
 | [3899-angles-of-a-triangle](https://github.com/Shivamjat7/leetcode/tree/master/3899-angles-of-a-triangle) |
 ## Doubly-Linked List
 |  |
@@ -632,4 +636,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0878-nth-magical-number](https://github.com/Shivamjat7/leetcode/tree/master/0878-nth-magical-number) |
+## Sweep Line
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/Shivamjat7/leetcode/tree/master/0391-perfect-rectangle) |
 <!---LeetCode Topics End-->
