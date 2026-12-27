@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
 | [0827-making-a-large-island](https://github.com/Shivamjat7/leetcode/tree/master/0827-making-a-large-island) |
 | [0877-stone-game](https://github.com/Shivamjat7/leetcode/tree/master/0877-stone-game) |
+| [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/Shivamjat7/leetcode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0907-sum-of-subarray-minimums](https://github.com/Shivamjat7/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [0911-online-election](https://github.com/Shivamjat7/leetcode/tree/master/0911-online-election) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Shivamjat7/leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
+| [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Shivamjat7/leetcode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shivamjat7/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Shivamjat7/leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
@@ -474,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0791-custom-sort-string](https://github.com/Shivamjat7/leetcode/tree/master/0791-custom-sort-string) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
+| [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
 | [1048-longest-string-chain](https://github.com/Shivamjat7/leetcode/tree/master/1048-longest-string-chain) |
 | [1288-remove-covered-intervals](https://github.com/Shivamjat7/leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Shivamjat7/leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -518,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shivamjat7/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
+| [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
 | [1048-longest-string-chain](https://github.com/Shivamjat7/leetcode/tree/master/1048-longest-string-chain) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivamjat7/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shivamjat7/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -698,4 +702,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0457-circular-array-loop](https://github.com/Shivamjat7/leetcode/tree/master/0457-circular-array-loop) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
