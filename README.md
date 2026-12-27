@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/Shivamjat7/leetcode/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/Shivamjat7/leetcode/tree/master/0778-swim-in-rising-water) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shivamjat7/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Shivamjat7/leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
 | [0827-making-a-large-island](https://github.com/Shivamjat7/leetcode/tree/master/0827-making-a-large-island) |
@@ -515,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Shivamjat7/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0556-next-greater-element-iii](https://github.com/Shivamjat7/leetcode/tree/master/0556-next-greater-element-iii) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shivamjat7/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
 | [1048-longest-string-chain](https://github.com/Shivamjat7/leetcode/tree/master/1048-longest-string-chain) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivamjat7/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
