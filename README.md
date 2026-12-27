@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/Shivamjat7/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [0911-online-election](https://github.com/Shivamjat7/leetcode/tree/master/0911-online-election) |
 | [0948-bag-of-tokens](https://github.com/Shivamjat7/leetcode/tree/master/0948-bag-of-tokens) |
+| [0986-interval-list-intersections](https://github.com/Shivamjat7/leetcode/tree/master/0986-interval-list-intersections) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Shivamjat7/leetcode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1048-longest-string-chain](https://github.com/Shivamjat7/leetcode/tree/master/1048-longest-string-chain) |
 | [1260-shift-2d-grid](https://github.com/Shivamjat7/leetcode/tree/master/1260-shift-2d-grid) |
@@ -526,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Shivamjat7/leetcode/tree/master/0948-bag-of-tokens) |
+| [0986-interval-list-intersections](https://github.com/Shivamjat7/leetcode/tree/master/0986-interval-list-intersections) |
 | [1048-longest-string-chain](https://github.com/Shivamjat7/leetcode/tree/master/1048-longest-string-chain) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivamjat7/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shivamjat7/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -680,6 +682,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/Shivamjat7/leetcode/tree/master/0391-perfect-rectangle) |
+| [0986-interval-list-intersections](https://github.com/Shivamjat7/leetcode/tree/master/0986-interval-list-intersections) |
 ## Tree
 |  |
 | ------- |
