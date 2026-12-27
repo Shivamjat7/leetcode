@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2050-parallel-courses-iii](https://github.com/Shivamjat7/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2109-adding-spaces-to-a-string](https://github.com/Shivamjat7/leetcode/tree/master/2109-adding-spaces-to-a-string) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Shivamjat7/leetcode/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/Shivamjat7/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/Shivamjat7/leetcode/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2611-mice-and-cheese](https://github.com/Shivamjat7/leetcode/tree/master/2611-mice-and-cheese) |
 | [2683-neighboring-bitwise-xor](https://github.com/Shivamjat7/leetcode/tree/master/2683-neighboring-bitwise-xor) |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/Shivamjat7/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shivamjat7/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Shivamjat7/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/Shivamjat7/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2611-mice-and-cheese](https://github.com/Shivamjat7/leetcode/tree/master/2611-mice-and-cheese) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Shivamjat7/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Shivamjat7/leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -541,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1754-largest-merge-of-two-strings](https://github.com/Shivamjat7/leetcode/tree/master/1754-largest-merge-of-two-strings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivamjat7/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/Shivamjat7/leetcode/tree/master/2109-adding-spaces-to-a-string) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/Shivamjat7/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shivamjat7/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Binary Search
 |  |
@@ -556,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0878-nth-magical-number](https://github.com/Shivamjat7/leetcode/tree/master/0878-nth-magical-number) |
 | [0911-online-election](https://github.com/Shivamjat7/leetcode/tree/master/0911-online-election) |
 | [1044-longest-duplicate-substring](https://github.com/Shivamjat7/leetcode/tree/master/1044-longest-duplicate-substring) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/Shivamjat7/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shivamjat7/leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3620-network-recovery-pathways](https://github.com/Shivamjat7/leetcode/tree/master/3620-network-recovery-pathways) |
 ## Prefix Sum
