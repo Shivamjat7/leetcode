@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0436-find-right-interval](https://github.com/Shivamjat7/leetcode/tree/master/0436-find-right-interval) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shivamjat7/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0454-4sum-ii](https://github.com/Shivamjat7/leetcode/tree/master/0454-4sum-ii) |
+| [0457-circular-array-loop](https://github.com/Shivamjat7/leetcode/tree/master/0457-circular-array-loop) |
 | [0474-ones-and-zeroes](https://github.com/Shivamjat7/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/Shivamjat7/leetcode/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/Shivamjat7/leetcode/tree/master/0477-total-hamming-distance) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0432-all-oone-data-structure](https://github.com/Shivamjat7/leetcode/tree/master/0432-all-oone-data-structure) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shivamjat7/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0454-4sum-ii](https://github.com/Shivamjat7/leetcode/tree/master/0454-4sum-ii) |
+| [0457-circular-array-loop](https://github.com/Shivamjat7/leetcode/tree/master/0457-circular-array-loop) |
 | [0508-most-frequent-subtree-sum](https://github.com/Shivamjat7/leetcode/tree/master/0508-most-frequent-subtree-sum) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Shivamjat7/leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [0554-brick-wall](https://github.com/Shivamjat7/leetcode/tree/master/0554-brick-wall) |
@@ -506,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0165-compare-version-numbers](https://github.com/Shivamjat7/leetcode/tree/master/0165-compare-version-numbers) |
+| [0457-circular-array-loop](https://github.com/Shivamjat7/leetcode/tree/master/0457-circular-array-loop) |
 | [0475-heaters](https://github.com/Shivamjat7/leetcode/tree/master/0475-heaters) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Shivamjat7/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
@@ -686,4 +689,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0478-generate-random-point-in-a-circle](https://github.com/Shivamjat7/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0457-circular-array-loop](https://github.com/Shivamjat7/leetcode/tree/master/0457-circular-array-loop) |
 <!---LeetCode Topics End-->
