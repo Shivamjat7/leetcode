@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 | [0735-asteroid-collision](https://github.com/Shivamjat7/leetcode/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/Shivamjat7/leetcode/tree/master/0778-swim-in-rising-water) |
+| [0781-rabbits-in-forest](https://github.com/Shivamjat7/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shivamjat7/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Shivamjat7/leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Shivamjat7/leetcode/tree/master/0767-reorganize-string) |
+| [0781-rabbits-in-forest](https://github.com/Shivamjat7/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0791-custom-sort-string](https://github.com/Shivamjat7/leetcode/tree/master/0791-custom-sort-string) |
 | [0911-online-election](https://github.com/Shivamjat7/leetcode/tree/master/0911-online-election) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Shivamjat7/leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Shivamjat7/leetcode/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0670-maximum-swap](https://github.com/Shivamjat7/leetcode/tree/master/0670-maximum-swap) |
 | [0754-reach-a-number](https://github.com/Shivamjat7/leetcode/tree/master/0754-reach-a-number) |
+| [0781-rabbits-in-forest](https://github.com/Shivamjat7/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0877-stone-game](https://github.com/Shivamjat7/leetcode/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/Shivamjat7/leetcode/tree/master/0878-nth-magical-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivamjat7/leetcode/tree/master/1903-largest-odd-number-in-string) |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Shivamjat7/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Shivamjat7/leetcode/tree/master/0767-reorganize-string) |
+| [0781-rabbits-in-forest](https://github.com/Shivamjat7/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Shivamjat7/leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
