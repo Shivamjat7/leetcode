@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0648-replace-words](https://github.com/Shivamjat7/leetcode/tree/master/0648-replace-words) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Shivamjat7/leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
+| [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 | [0735-asteroid-collision](https://github.com/Shivamjat7/leetcode/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/Shivamjat7/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shivamjat7/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/Shivamjat7/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Shivamjat7/leetcode/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/Shivamjat7/leetcode/tree/master/0707-design-linked-list) |
+| [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 | [0901-online-stock-span](https://github.com/Shivamjat7/leetcode/tree/master/0901-online-stock-span) |
 | [0911-online-election](https://github.com/Shivamjat7/leetcode/tree/master/0911-online-election) |
 | [0933-number-of-recent-calls](https://github.com/Shivamjat7/leetcode/tree/master/0933-number-of-recent-calls) |
@@ -561,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/Shivamjat7/leetcode/tree/master/0475-heaters) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Shivamjat7/leetcode/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Shivamjat7/leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 | [0754-reach-a-number](https://github.com/Shivamjat7/leetcode/tree/master/0754-reach-a-number) |
 | [0778-swim-in-rising-water](https://github.com/Shivamjat7/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0826-most-profit-assigning-work](https://github.com/Shivamjat7/leetcode/tree/master/0826-most-profit-assigning-work) |
@@ -684,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/Shivamjat7/leetcode/tree/master/0220-contains-duplicate-iii) |
+| [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 ## Cartesian Tree
 |  |
 | ------- |
@@ -736,4 +740,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Shivamjat7/leetcode/tree/master/0881-boats-to-save-people) |
+## Segment Tree
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
