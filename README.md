@@ -572,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Shivamjat7/leetcode/tree/master/0278-first-bad-version) |
 | [0354-russian-doll-envelopes](https://github.com/Shivamjat7/leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0436-find-right-interval](https://github.com/Shivamjat7/leetcode/tree/master/0436-find-right-interval) |
 | [0475-heaters](https://github.com/Shivamjat7/leetcode/tree/master/0475-heaters) |
@@ -760,4 +761,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shivamjat7/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
