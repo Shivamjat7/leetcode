@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/Shivamjat7/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/Shivamjat7/leetcode/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/Shivamjat7/leetcode/tree/master/0477-total-hamming-distance) |
+| [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
 | [0495-teemo-attacking](https://github.com/Shivamjat7/leetcode/tree/master/0495-teemo-attacking) |
 | [0506-relative-ranks](https://github.com/Shivamjat7/leetcode/tree/master/0506-relative-ranks) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Shivamjat7/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/Shivamjat7/leetcode/tree/master/0464-can-i-win) |
 | [0477-total-hamming-distance](https://github.com/Shivamjat7/leetcode/tree/master/0477-total-hamming-distance) |
 | [0478-generate-random-point-in-a-circle](https://github.com/Shivamjat7/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
+| [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
 | [0556-next-greater-element-iii](https://github.com/Shivamjat7/leetcode/tree/master/0556-next-greater-element-iii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shivamjat7/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Shivamjat7/leetcode/tree/master/0668-kth-smallest-number-in-multiplication-table) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0403-frog-jump](https://github.com/Shivamjat7/leetcode/tree/master/0403-frog-jump) |
 | [0464-can-i-win](https://github.com/Shivamjat7/leetcode/tree/master/0464-can-i-win) |
 | [0474-ones-and-zeroes](https://github.com/Shivamjat7/leetcode/tree/master/0474-ones-and-zeroes) |
+| [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shivamjat7/leetcode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/Shivamjat7/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0688-knight-probability-in-chessboard](https://github.com/Shivamjat7/leetcode/tree/master/0688-knight-probability-in-chessboard) |
@@ -435,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/Shivamjat7/leetcode/tree/master/0024-swap-nodes-in-pairs) |
+| [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Shivamjat7/leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Design
 |  |
@@ -684,6 +688,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/Shivamjat7/leetcode/tree/master/0464-can-i-win) |
+| [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shivamjat7/leetcode/tree/master/0877-stone-game) |
 ## Bitmask
 |  |
@@ -698,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
 | [0778-swim-in-rising-water](https://github.com/Shivamjat7/leetcode/tree/master/0778-swim-in-rising-water) |
 ## Dijkstra's Algorithm
 |  |
@@ -777,4 +783,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Shivamjat7/leetcode/tree/master/0278-first-bad-version) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
