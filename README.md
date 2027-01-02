@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/Shivamjat7/leetcode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0648-replace-words](https://github.com/Shivamjat7/leetcode/tree/master/0648-replace-words) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Shivamjat7/leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0720-longest-word-in-dictionary](https://github.com/Shivamjat7/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 | [0735-asteroid-collision](https://github.com/Shivamjat7/leetcode/tree/master/0735-asteroid-collision) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Shivamjat7/leetcode/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/Shivamjat7/leetcode/tree/master/0621-task-scheduler) |
 | [0648-replace-words](https://github.com/Shivamjat7/leetcode/tree/master/0648-replace-words) |
+| [0720-longest-word-in-dictionary](https://github.com/Shivamjat7/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Shivamjat7/leetcode/tree/master/0767-reorganize-string) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Shivamjat7/leetcode/tree/master/0567-permutation-in-string) |
 | [0648-replace-words](https://github.com/Shivamjat7/leetcode/tree/master/0648-replace-words) |
 | [0678-valid-parenthesis-string](https://github.com/Shivamjat7/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0720-longest-word-in-dictionary](https://github.com/Shivamjat7/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Shivamjat7/leetcode/tree/master/0767-reorganize-string) |
@@ -524,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Shivamjat7/leetcode/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shivamjat7/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shivamjat7/leetcode/tree/master/0646-maximum-length-of-pair-chain) |
+| [0720-longest-word-in-dictionary](https://github.com/Shivamjat7/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0767-reorganize-string](https://github.com/Shivamjat7/leetcode/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/Shivamjat7/leetcode/tree/master/0791-custom-sort-string) |
@@ -628,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/Shivamjat7/leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0212-word-search-ii](https://github.com/Shivamjat7/leetcode/tree/master/0212-word-search-ii) |
 | [0648-replace-words](https://github.com/Shivamjat7/leetcode/tree/master/0648-replace-words) |
+| [0720-longest-word-in-dictionary](https://github.com/Shivamjat7/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [3597-partition-string](https://github.com/Shivamjat7/leetcode/tree/master/3597-partition-string) |
 ## Counting
 |  |
