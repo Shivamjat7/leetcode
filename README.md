@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
 | [0729-my-calendar-i](https://github.com/Shivamjat7/leetcode/tree/master/0729-my-calendar-i) |
 | [0735-asteroid-collision](https://github.com/Shivamjat7/leetcode/tree/master/0735-asteroid-collision) |
+| [0752-open-the-lock](https://github.com/Shivamjat7/leetcode/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/Shivamjat7/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0781-rabbits-in-forest](https://github.com/Shivamjat7/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shivamjat7/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0648-replace-words](https://github.com/Shivamjat7/leetcode/tree/master/0648-replace-words) |
 | [0720-longest-word-in-dictionary](https://github.com/Shivamjat7/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
+| [0752-open-the-lock](https://github.com/Shivamjat7/leetcode/tree/master/0752-open-the-lock) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Shivamjat7/leetcode/tree/master/0767-reorganize-string) |
 | [0781-rabbits-in-forest](https://github.com/Shivamjat7/leetcode/tree/master/0781-rabbits-in-forest) |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Shivamjat7/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0720-longest-word-in-dictionary](https://github.com/Shivamjat7/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
+| [0752-open-the-lock](https://github.com/Shivamjat7/leetcode/tree/master/0752-open-the-lock) |
 | [0763-partition-labels](https://github.com/Shivamjat7/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Shivamjat7/leetcode/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/Shivamjat7/leetcode/tree/master/0791-custom-sort-string) |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/Shivamjat7/leetcode/tree/master/0399-evaluate-division) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Shivamjat7/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0721-accounts-merge](https://github.com/Shivamjat7/leetcode/tree/master/0721-accounts-merge) |
+| [0752-open-the-lock](https://github.com/Shivamjat7/leetcode/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/Shivamjat7/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/Shivamjat7/leetcode/tree/master/0827-making-a-large-island) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Shivamjat7/leetcode/tree/master/0847-shortest-path-visiting-all-nodes) |
@@ -798,4 +802,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Shivamjat7/leetcode/tree/master/0486-predict-the-winner) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/Shivamjat7/leetcode/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
